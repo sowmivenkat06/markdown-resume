@@ -1,13 +1,12 @@
-# markdown-resume
-# SOWMIYA M V
+# SOWMIYA M V 
 
-📧 sowmiyav17@gmail.com  
+📧 sowmiyamv17@gmail.com   
 📞 +91 6369359341  
 📍 Erode  
 
 🔗 [LinkedIn](https://linkedin.com/in/sowmiya-m-v)  
 🔗 [GitHub](https://github.com/sowmivenkat06)  
-🔗 [Portfolio](https://sowmiya-m-v.github.io)  
+
 🔗 [HackerRank](https://www.hackerrank.com/sowmiya_mv)
 
 ---
