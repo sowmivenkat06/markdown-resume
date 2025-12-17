@@ -6,7 +6,6 @@
 
 🔗 [LinkedIn](https://linkedin.com/in/sowmiya-m-v)  
 🔗 [GitHub](https://github.com/sowmivenkat06)  
-
 🔗 [HackerRank](https://www.hackerrank.com/sowmiya_mv)
 
 ---
@@ -121,7 +120,5 @@ CGPA: **8.25** (4th Semester)
 
 ## Achievements
 
-- **First Place** – Smart Posture Improvement and Alignment (IoT)  
-  Department-level Ruby Year Celebration,  
-  Kongu Engineering College (2025)
+- **First Place** – Smart Posture Improvement and Alignment (IoT)  Department-level Ruby Year Celebration,Kongu Engineering College (2025)
 
