@@ -95,6 +95,20 @@ CGPA: **8.25** (4th Semester)
 - Time management  
 
 ---
+## Areas of Interest
+
+- Web Development  
+- Data Science  
+- UI/UX Design (Figma)  
+
+---
+
+
+## Achievements
+
+- **First Place** – Smart Posture Improvement and Alignment (IoT)  Department-level Ruby Year Celebration,Kongu Engineering College (2025)
+
+---
 
 ## Leadership
 
@@ -104,21 +118,9 @@ CGPA: **8.25** (4th Semester)
 
 ---
 
-## Areas of Interest
-
-- Web Development  
-- Data Science  
-- UI/UX Design (Figma)  
-
----
 
 ## Certification
 
 - **MongoDB Associate Developer** – *April 2025*
 
----
-
-## Achievements
-
-- **First Place** – Smart Posture Improvement and Alignment (IoT)  Department-level Ruby Year Celebration,Kongu Engineering College (2025)
 
